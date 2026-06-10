@@ -1,0 +1,26 @@
+基于逻辑回归的乳腺肿瘤生物病理分类实验
+
+一、项目功能
+本项目使用Python和Numpy库实现逻辑回归（Logistic Regression）算法，sklearn等,完成二分类任务。
+
+二、文件说明
+1. Logistic.py：底层代码，实现逻辑回归的sigmoid函数、梯度下降、训练与预测
+2. Logistic_bio.py：调包代码
+2. read.txt：项目说明文档
+3. 数据集文件：用于实验的分类数据
+
+三、运行环境
+Python 3.7
+需要安装numpy库：
+pip install numpy
+pip install numpy pandas scikit-learn matplotlib
+
+四、运行方法
+1. 确保数据集放在同一目录下
+2. 运行命令：python Logistic_bio.py、python Logistic.py
+3. 程序会输出测试集准确率
+
+五、实现原理
+1. 使用sigmoid函数将预测值转换为0~1概率
+2. 使用梯度下降算法更新权重w和偏置b
+3. 预测时以0.5为阈值划分分类结果
